@@ -1,0 +1,8 @@
+{
+  "prompt": "An authentic Japanese Edo-period ukiyo-e woodblock print depicting a very steeply sloped Mount Fuji. A single tiny traveler is carefully stepping downwards along a jagged, terraced ridge, mimicking the mathematical path of gradient descent. The distinct visual grammar includes flat areas of unmodulated, muted indigo and ochre colors, pristine solid black key-block outlines, 'bokashi' color gradients in the sky, and isometric aerial perspective. Absolutely no photographic shading, no 3D rendering, visible paper texture and woodgrain.",
+  "model": "Imagen 3",
+  "concept": "Gradient descent",
+  "tradition_name": "Japanese Edo-period woodblock prints (ukiyo-e)",
+  "tradition_period": "1603-1868",
+  "tradition_approach": "Employs strict ukiyo-e grammar: flat unmodulated color fields, thick solid black key-block outlines, isometric spatial depth, and bokashi color gradients in the sky, avoiding any modern chiaroscuro or 3D photographic lighting completely."
+}
